@@ -55,5 +55,133 @@
     "sources": [
       {"label": "CFPB Closing Disclosure explainer", "url": "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/", "note": "Background on the consumer form's closing figures, deposits and credits. The fictional allocation and reserve amounts above are original teaching assumptions."}
     ]
+  },
+  "listing-readiness": {
+    "heading": "Build a listing launch decision record",
+    "intro": "Track the specific evidence needed before accepting reservations. Separate checks that affect every stay from items that only affect a particular date or amenity.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Reconcile the listing with the setup record",
+        "paragraphs": [
+          "List each guest-facing promise with the evidence that supports it. Compare occupancy limits, bed setup, check-in instructions and any amenity claims with current photos and operating records."
+        ]
+      },
+      {
+        "heading": "Decide what can go live",
+        "paragraphs": [
+          "Suppose a listing draft promises dedicated parking but the owner has only verified street parking. Update the description and record the supporting source. If that uncertainty affects an already confirmed stay, assign the guest communication and record when it was resolved."
+        ]
+      },
+      {
+        "heading": "Set the next review",
+        "paragraphs": [
+          "Record the affected dates, who owns each open item, and the evidence that will support reopening or publishing. Use one versioned snapshot for the go-live decision."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Decision gates",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/decision-gates/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
+  },
+  "loan-conditions": {
+    "heading": "Keep a dated log of loan conditions",
+    "intro": "Track each requested item against the lender’s current wording and the exact document version delivered.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Capture the current request",
+        "paragraphs": [
+          "Record the requesting party, request date, exact document or action, deadline and who is preparing it. Ask the lender what period, entities and format it needs if the request is ambiguous."
+        ]
+      },
+      {
+        "heading": "Distinguish sent from cleared",
+        "paragraphs": [
+          "In a hypothetical packet, the buyer sends a statement through September but the lender requested October activity. Record September as delivered and October as open. Keep the request active until the lender confirms what it accepted."
+        ]
+      },
+      {
+        "heading": "Review dates before committing",
+        "paragraphs": [
+          "Compare pending items to diligence and closing dates. If the lender revises a request, retain the original wording and attach the latest notice to the open item."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lender comparison",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/lender-comparison/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
+  },
+  "moisture-follow-up": {
+    "heading": "Turn a moisture note into a follow-up scope",
+    "intro": "Keep the observed condition, proposed work and verification of completion in separate rows.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Preserve the observation",
+        "paragraphs": [
+          "Record the date, location, original wording and any limitations in the inspection or vendor report. Keep a marked location photo or diagram if you have permission to share it."
+        ]
+      },
+      {
+        "heading": "Name the open question",
+        "paragraphs": [
+          "An inspection note describes staining below a window. A later invoice lists interior painting in the room. The painting invoice leaves the source of moisture unresolved. Ask the appropriate professional to explain what was observed, what work was completed, and what still needs follow-up."
+        ]
+      },
+      {
+        "heading": "Record the decision and owner",
+        "paragraphs": [
+          "Keep the report version, proposed scope, accepted work, and completion evidence together. If a report recommends further review, assign a responsible person and a date rather than relying on an unverified assumption."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Decision gates",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/decision-gates/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
+  },
+  "setup-contingency": {
+    "heading": "Separate setup overruns from the contingency balance",
+    "intro": "Keep visible which supported changes use your setup allowance and how much remains.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Start with cash commitments",
+        "paragraphs": [
+          "Separate items already paid, accepted orders still due, and estimate-only items. Include expected delivery and installation costs when comparable quotes cover different scopes."
+        ]
+      },
+      {
+        "heading": "Update the allowance with identifiable changes",
+        "paragraphs": [
+          "A hypothetical setup budget includes $4,000 in contingency. A confirmed $900 delivery increase and $1,250 change order leave $1,850 unallocated. A $700 supplier quote remains a pending scenario until accepted. If accepted, the remaining balance falls to $1,150."
+        ]
+      },
+      {
+        "heading": "Assign the next review",
+        "paragraphs": [
+          "Record the decision-maker, quote expiration and the date each payment could be due. Compare the revised setup balance with any cash earmarked for other obligations."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cash allocation",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/cash-allocation/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
   }
 }
