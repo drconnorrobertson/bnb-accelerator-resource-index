@@ -1,3 +1,237 @@
-Traceback (most recent call last):
-  File "<stdin>", line 18, in <module>
-AssertionError
+{
+  "cash-allocation": {
+    "heading": "Reconcile cash before deciding what remains available",
+    "intro": "A purchase budget needs one dated starting balance and a list of obligations that have not yet left that balance. Otherwise, a deposit can be deducted twice, a furnishing bill can disappear between worksheets, or money reserved for operations can look available for another purchase. The example below shows the reconciliation; it does not establish that any particular reserve or purchase is suitable.",
+    "sections": [
+      {
+        "heading": "A fictional cash bridge",
+        "paragraphs": [
+          "Assume the buyer has $180,000 of cash allocated to this project on the worksheet date. A $10,000 earnest-money deposit was paid before that date and is already absent from this balance. The current settlement estimate calls for another $95,000 at closing, after allowing for the deposit and any stated credits. Furnishing, installation and other setup invoices still require $25,000. The buyer has separately chosen to protect $35,000 for operations in this illustration.",
+          "These are invented teaching amounts, not a customer result, lender requirement or recommended reserve. All remaining outflows are assumed unpaid, and the example assumes no additional inflows. Treat an expected future reimbursement or booking receipt as a separate assumption rather than adding it to today's available cash."
+        ],
+        "ledger": {
+          "caption": "Hypothetical allocation from one dated cash balance",
+          "opening": 180000,
+          "deductions": [
+            {
+              "label": "Remaining cash to close",
+              "amount": 95000
+            },
+            {
+              "label": "Unpaid setup commitments",
+              "amount": 25000
+            },
+            {
+              "label": "Protected operating reserve",
+              "amount": 35000
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Why the deposit is not deducted again",
+        "paragraphs": [
+          "The starting balance is measured after the $10,000 deposit cleared, and the $95,000 is the amount still needed to close. Subtracting that deposit again would understate unallocated cash by $10,000. Conversely, using a balance from before the deposit cleared without recording the outstanding payment would overstate it. A payment in transit needs a reconciling entry: choose one cutoff time and account for it once.",
+          "Use the settlement professional's current transaction documents to identify the amount still due. On the consumer mortgage form described in the CFPB's Closing Disclosure explainer, Cash to Close and Closing Costs are different totals, and deposits and credits affect the closing calculation. The explainer is background for that form; some investment and business-purpose transactions use different documentation. Do not assume a consumer form applies to every short-term-rental purchase."
+        ]
+      },
+      {
+        "heading": "Keep committed cash and protected cash visible",
+        "paragraphs": [
+          "In the example, $60,000 remains after the closing and setup commitments. That is cash remaining before the protected reserve. Only $25,000 remains unallocated after the $35,000 reserve is set aside. Keeping those two results separate prevents the reserve from being offered twice, once as an operating buffer and again as available acquisition cash.",
+          "A protected allocation does not necessarily mean money has left the account, nor does it establish a lender's required reserve. Record why the amount is protected and who set the constraint. Confirm any financing conditions with the actual lender. A positive unallocated balance answers this worksheet's arithmetic question; it does not establish affordability, borrowing eligibility or investment merit."
+        ]
+      },
+      {
+        "heading": "Change one assumption and identify the gap",
+        "paragraphs": [
+          "If unpaid setup commitments rise from $25,000 to $40,000 and every other input stays fixed, unallocated cash falls from $25,000 to $10,000. If an additional unpaid $12,000 repair is then identified, the allocation is short by $2,000. The negative result identifies an unresolved funding gap under these assumptions; changing its label to contingency does not fund it. Avoid automatically reducing the protected reserve to make the total look positive."
+        ]
+      },
+      {
+        "heading": "Make the next review reproducible",
+        "paragraphs": [
+          "For each line, retain the source date, the amount still unpaid, the responsible party and whether the amount is observed, quoted or assumed. Separate a quote from an accepted order, and note whether tax, delivery and installation are included. Use non-sensitive references in the browser checklist rather than account numbers or confidential statements."
+        ],
+        "items": [
+          "Reconcile the dated balance to payments in transit and exclude cash committed to other projects.",
+          "Match remaining closing funds to the current settlement calculation; explain deposits, credits and changes rather than adding overlapping totals.",
+          "List unpaid setup and repair commitments separately from amounts already reflected in the balance.",
+          "Record the reserve constraint and leave unresolved amounts visible in the checklist below."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFPB Closing Disclosure explainer",
+        "url": "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/",
+        "note": "Background on the consumer form's closing figures, deposits and credits. The fictional allocation and reserve amounts above are original teaching assumptions."
+      }
+    ]
+  },
+  "listing-readiness": {
+    "heading": "Build a listing launch decision record",
+    "intro": "Track the specific evidence needed before accepting reservations. Separate checks that affect every stay from items that only affect a particular date or amenity.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Reconcile the listing with the setup record",
+        "paragraphs": [
+          "List each guest-facing promise with the evidence that supports it. Compare occupancy limits, bed setup, check-in instructions and any amenity claims with current photos and operating records."
+        ]
+      },
+      {
+        "heading": "Decide what can go live",
+        "paragraphs": [
+          "Suppose a listing draft promises dedicated parking but the owner has only verified street parking. Update the description and record the supporting source. If that uncertainty affects an already confirmed stay, assign the guest communication and record when it was resolved."
+        ]
+      },
+      {
+        "heading": "Check each claim against the current photo inventory",
+        "paragraphs": [
+          "In the worked listing case, the photo inventory confirms three bedrooms and outdoor seating. The draft advertises four bedrooms and an amenity still on order. Record the supported bedroom count and omit the new amenity until installation is verified. Keep the evidence reference with each edited claim."
+        ]
+      },
+      {
+        "heading": "Set the next review",
+        "paragraphs": [
+          "Record the affected dates, who owns each open item, and the evidence that will support reopening or publishing. Use one versioned snapshot for the go-live decision."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Worked listing readiness case 30",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/listing-readiness/#case-30",
+        "note": "Compare the listing draft with the photo inventory and approval checklist."
+      },
+      {
+        "label": "Decision gates",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/decision-gates/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
+  },
+  "loan-conditions": {
+    "heading": "Keep a dated log of loan conditions",
+    "intro": "Track each requested item against the lender’s current wording and the exact document version delivered.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Capture the current request",
+        "paragraphs": [
+          "Record the requesting party, request date, exact document or action, deadline and who is preparing it. Ask the lender what period, entities and format it needs if the request is ambiguous."
+        ]
+      },
+      {
+        "heading": "Distinguish sent from cleared",
+        "paragraphs": [
+          "In a hypothetical packet, the buyer sends a statement through September but the lender requested October activity. Record September as delivered and October as open. Keep the request active until the lender confirms what it accepted."
+        ]
+      },
+      {
+        "heading": "Review dates before committing",
+        "paragraphs": [
+          "Compare pending items to diligence and closing dates. If the lender revises a request, retain the original wording and attach the latest notice to the open item."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lender comparison",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/lender-comparison/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
+  },
+  "moisture-follow-up": {
+    "heading": "Turn a moisture note into a follow-up scope",
+    "intro": "Keep the observed condition, proposed work and verification of completion in separate rows.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Preserve the observation",
+        "paragraphs": [
+          "Record the date, location, original wording and any limitations in the inspection or vendor report. Keep a marked location photo or diagram if you have permission to share it."
+        ]
+      },
+      {
+        "heading": "Name the open question",
+        "paragraphs": [
+          "An inspection note describes staining below a window. A later invoice lists interior painting in the room. The painting invoice leaves the source of moisture unresolved. Ask the appropriate professional to explain what was observed, what work was completed, and what still needs follow-up."
+        ]
+      },
+      {
+        "heading": "Record the decision and owner",
+        "paragraphs": [
+          "Keep the report version, proposed scope, accepted work, and completion evidence together. If a report recommends further review, assign a responsible person and a date rather than relying on an unverified assumption."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Decision gates",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/decision-gates/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
+  },
+  "setup-contingency": {
+    "heading": "Separate setup overruns from the contingency balance",
+    "intro": "Keep visible which supported changes use your setup allowance and how much remains.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Start with cash commitments",
+        "paragraphs": [
+          "Separate items already paid, accepted orders still due, and estimate-only items. Include expected delivery and installation costs when comparable quotes cover different scopes."
+        ]
+      },
+      {
+        "heading": "Update the allowance with identifiable changes",
+        "paragraphs": [
+          "A hypothetical setup budget includes $4,000 in contingency. A confirmed $900 delivery increase and $1,250 change order leave $1,850 unallocated. A $700 supplier quote remains a pending scenario until accepted. If accepted, the remaining balance falls to $1,150."
+        ]
+      },
+      {
+        "heading": "Assign the next review",
+        "paragraphs": [
+          "Record the decision-maker, quote expiration and the date each payment could be due. Compare the revised setup balance with any cash earmarked for other obligations."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cash allocation",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/cash-allocation/",
+        "note": "Continue the evidence review using the related resource and worksheet."
+      }
+    ]
+  },
+  "accessibility-information": {
+    "heading": "Verify guest-facing accessibility details",
+    "intro": "Record measured features and the route a guest would take before writing the listing.",
+    "updated": "2026-11-28",
+    "sections": [
+      {
+        "heading": "Separate the entrance from the bedroom location",
+        "paragraphs": [
+          "The example notes identify an entrance step and a ground-floor bedroom. Report those observations separately. Leave the route, doorway details and other unverified measurements open until the property operator checks them."
+        ]
+      },
+      {
+        "heading": "Resolve the document version before publishing",
+        "paragraphs": [
+          "Record the date and owner of each copy of the feature notes. If two revisions disagree, confirm which one reflects the property today before updating the description."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Worked accessibility information case 05",
+        "url": "https://bnb-accelerator-resource-index.vercel.app/library/accessibility-information/#case-05",
+        "note": "Review the example with two versions of the feature notes."
+      }
+    ]
+  }
+}
